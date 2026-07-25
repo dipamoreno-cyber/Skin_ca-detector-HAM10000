@@ -29,3 +29,6 @@ for specialist review while reducing unnecessary biopsies on clearly benign ones
 
 ## Tech stack
 Python, TensorFlow/Keras, scikit-learn, pandas, matplotlib/seaborn, Google Colab
+
+## Live demo
+https://skin-lesionclassifier.netlify.app/
